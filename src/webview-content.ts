@@ -250,7 +250,7 @@ function renderLesson(data: LessonData): string {
         <div class="tabs">${tabsHtml}</div>
         ${panelsHtml}
         <div class="footer">
-            <a href="https://wordorb.ai?ref=vscode">wordorb.ai</a> &mdash; 226K lessons
+            <a href="https://wordorb.ai?ref=vscode">wordorb.ai</a> &mdash; daily lessons
         </div>
         <script>
             (function() {
@@ -309,7 +309,7 @@ function renderQuiz(data: QuizData): string {
         </div>
         <div id="quiz-score" class="score" style="display:none;"></div>
         <div class="footer">
-            <a href="https://wordorb.ai?ref=vscode">wordorb.ai</a> &mdash; 21K assessments
+            <a href="https://wordorb.ai?ref=vscode">wordorb.ai</a> &mdash; 45,916 assessment items
         </div>
         <script>
             (function() {

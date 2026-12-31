@@ -12,7 +12,7 @@ Look up any English word instantly from your editor. Definitions, IPA pronunciat
 
 ## Setup
 
-1. Build the extension from this repository (see Development below) and install the `.vsix` file it produces. It is not on the VS Code Marketplace yet.
+1. Build the extension from this repository (see Development below), then run `code --install-extension wordorb-vocabulary-1.0.0.vsix`. It is not on the VS Code Marketplace yet.
 2. Open Settings (`Ctrl+,`) and search for `wordorb`.
 3. Enter your API key (starts with `wo_`). Get one at [wordorb.ai](https://wordorb.ai).
 

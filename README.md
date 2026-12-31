@@ -12,7 +12,7 @@ Look up any English word instantly from your editor. Definitions, IPA pronunciat
 
 ## Setup
 
-1. Install the extension from the VS Code Marketplace.
+1. Build the extension from this repository (see Development below) and install the `.vsix` file it produces. It is not on the VS Code Marketplace yet.
 2. Open Settings (`Ctrl+,`) and search for `wordorb`.
 3. Enter your API key (starts with `wo_`). Get one at [wordorb.ai](https://wordorb.ai).
 
@@ -37,8 +37,8 @@ Look up any English word instantly from your editor. Definitions, IPA pronunciat
 ## API Coverage
 
 - **Word Orb** -- 162K words, IPA, etymology, 47 languages
-- **Lesson Orb** -- 226K lessons, 4 tracks, 3 age groups
-- **Quiz Orb** -- 21K assessments, 6 question types
+- **Lesson Orb** -- daily lessons in 4 tracks and 3 age groups
+- **Quiz Orb** -- 45,916 assessment items, 6 question types
 
 ## Development
 

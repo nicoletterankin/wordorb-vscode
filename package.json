@@ -8,7 +8,7 @@
   "icon": "assets/icon.png",
   "repository": {
     "type": "git",
-    "url": "https://github.com/lessonoftheday/wordorb-vscode"
+    "url": "https://github.com/nicoletterankin/wordorb-vscode"
   },
   "engines": {
     "vscode": "^1.80.0"

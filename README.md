@@ -1,6 +1,6 @@
-# WordOrb Vocabulary -- VS Code Extension
+# Word Orb Vocabulary -- VS Code Extension
 
-Look up any English word instantly from your editor. Definitions, IPA pronunciation, etymology, and translations in 47 languages -- powered by the WordOrb API.
+Look up any English word instantly from your editor. Definitions, IPA pronunciation, etymology, and translations in 47 languages -- powered by the Word Orb API.
 
 ## Features
 
@@ -12,7 +12,7 @@ Look up any English word instantly from your editor. Definitions, IPA pronunciat
 
 ## Setup
 
-1. Install the extension from the VS Code Marketplace.
+1. Build the extension from this repository (see Development below), then run `code --install-extension wordorb-vocabulary-1.0.0.vsix`. It is not on the VS Code Marketplace yet.
 2. Open Settings (`Ctrl+,`) and search for `wordorb`.
 3. Enter your API key (starts with `wo_`). Get one at [wordorb.ai](https://wordorb.ai).
 
@@ -29,7 +29,7 @@ Look up any English word instantly from your editor. Definitions, IPA pronunciat
 
 | Setting | Default | Description |
 |---------|---------|-------------|
-| `wordorb.apiKey` | `""` | Your WordOrb API key |
+| `wordorb.apiKey` | `""` | Your Word Orb API key |
 | `wordorb.defaultTone` | `"neutral"` | Default tone for lookups |
 | `wordorb.enableHover` | `true` | Show definitions on hover |
 | `wordorb.showStatusBar` | `true` | Show daily word in status bar |
@@ -37,8 +37,8 @@ Look up any English word instantly from your editor. Definitions, IPA pronunciat
 ## API Coverage
 
 - **Word Orb** -- 162K words, IPA, etymology, 47 languages
-- **Lesson Orb** -- 226K lessons, 4 tracks, 3 age groups
-- **Quiz Orb** -- 21K assessments, 6 question types
+- **Lesson Orb** -- daily lessons in 4 tracks and 3 age groups
+- **Quiz Orb** -- 45,916 assessment items, 6 question types
 
 ## Development
 
